@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 
-def add(a, b):
+def add(a=0, b=0, c=0):
     """Add two numbers"""
-    return a + b
+    return a + b + c
 
 def subtract(a, b):
     """Subtract two numbers"""
